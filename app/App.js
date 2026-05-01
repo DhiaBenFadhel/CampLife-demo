@@ -1,12 +1,5 @@
 import React, { useState } from "react";
-import {
-  View,
-  Text,
-  StyleSheet,
-  Modal,
-  Button,
-  ScrollView,
-} from "react-native";
+import { View, Text, StyleSheet, Modal, Button } from "react-native";
 import MapView, { Marker, PROVIDER_GOOGLE } from "react-native-maps";
 
 export default function App() {
@@ -74,7 +67,8 @@ export default function App() {
       latitude: 37.22996883673959,
       longitude: 10.016698756072532,
       location: "Metline - Bizerte",
-      description:"Mountain forest area with panoramic sea view and calm hiking trails.",
+      description:
+        "Mountain forest area with panoramic sea view and calm hiking trails.",
       fireRisk: "Low",
       humidity: "58%",
       temp: "23°C",
